@@ -1,0 +1,12 @@
+:root[data-theme="winter-2026"] {
+    --site-background: #eef2f5;
+    --topbar-background: linear-gradient(to bottom, #86a3af 0%, #5b6e95 100%, #5b6e95 100%);
+}
+
+:root[data-theme="winter-2026"] .home-hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url("../images/hero.jpg") center / cover no-repeat;
+}
+
+:root[data-theme="winter-2026"] .home-hero__logo {
+    width: auto;
+}

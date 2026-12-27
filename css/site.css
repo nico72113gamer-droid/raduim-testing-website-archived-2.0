@@ -1,0 +1,36 @@
+html,body{min-height:100%}
+body{display:flex;flex-direction:column;min-height:100vh}
+main{flex:1 0 auto}
+.site-footer{padding:18px 0;border-top:1px solid #ccc;color:#777;font-size:11px}
+.auth-panel>.panel-heading .panel-title{font-size:20px}
+.auth-panel>.panel-body{padding:20px}
+.auth-after{margin:15px 0 0}
+.auth-or{display:flex;align-items:center;margin:18px 0;color:#777;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.auth-or:before,.auth-or:after{content:"";flex:1;height:1px;background:#ddd}
+.auth-or:before{margin-right:12px}
+.auth-or:after{margin-left:12px}
+.btn-discord{color:#fff;background:#5865f2;border-color:#4752c4}
+.btn-discord:hover,.btn-discord:focus,.btn-discord:active{color:#fff;background:#4752c4;border-color:#3c45a5}
+.btn-discord svg{margin:-3px 10px 0 0;vertical-align:middle}
+.discord-user{color:#fff;background:#5865f2;border-color:#4752c4}
+.auth-done{display:inline-block;width:72px;height:72px;margin-bottom:15px;padding-top:16px;border-radius:50%;color:#fff;background:#138a0f}
+.device-code{font-family:Menlo,Monaco,Consolas,"Courier New",monospace;font-weight:bold;letter-spacing:.12em;text-align:center;text-transform:uppercase}
+.device-code-box{font:bold 28px/1.2 Menlo,Monaco,Consolas,"Courier New",monospace;letter-spacing:.12em;text-align:center;color:#0e650b;word-wrap:break-word}
+.auth-client{margin:0}
+.auth-client .media-object{width:52px;height:52px;border-radius:8px;object-fit:cover;background:#0e650b}
+.auth-client .media-body{vertical-align:middle}
+.auth-client .media-heading{margin:0 0 2px;font-size:18px}
+.auth-client-sub{color:#e6ffe5}
+.scope-panel .panel-title{font-size:12px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase}
+.scope-panel .checkbox{margin:0}
+.scope-panel .help-block{margin:2px 0 0;font-size:13px}
+.auth-buttons>div{margin-bottom:10px}
+.grant-panel .media-right{vertical-align:middle}
+.grant-panel:last-child{margin-bottom:0}
+.grant-details{margin:12px 0 0}
+.grant-details dt{color:#777;font-weight:normal}
+@media (min-width:768px){.grant-details dt{width:100px}.grant-details dd{margin-left:120px}}
+.request-id{word-wrap:break-word}
+.alert ul{margin:0;padding-left:20px}
+.alert .validation-summary-valid{display:none}
+.form-control.input-validation-error{border-color:#a94442}
