@@ -1,0 +1,322 @@
+<!DOCTYPE html><html lang="en" data-theme="winter-2026"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Radium - Sign up</title>
+    <meta name="description" content="Radium is a fan-made Rec Room revival where you can play a classic version of Rec Room, supported by a community of over 70,000 members.">
+    <meta property="og:title" content="Radium - Sign up">
+    <meta property="og:description" content="Re-experience a classic version of Rec Room with Radium, join a community of 70,000+ members!">
+        <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="css/bootstrap.min.nbbxafxz9v.css">
+    <link rel="stylesheet" href="css/site.1j63wq0asx.css">
+    <link rel="stylesheet" href="css/home.rr4l7d8s0r.css">
+    <link rel="stylesheet" href="css/people.z7ahgr7n3l.css">
+    <link rel="stylesheet" href="css/rooms.ib7pj52ejg.css">
+    <link rel="stylesheet" href="css/catalog.lqmnhhtek0.css">
+    <link rel="stylesheet" href="css/account.eo789y916x.css">
+        <link rel="stylesheet" href="css/theme.w3ify5jta1.css">
+    
+
+</head>
+<body>
+    <header class="site-navbar">
+    <div class="site-topbar">
+        <div class="site-topbar__inner">
+            <div class="site-topbar__left">
+                <a href="/" class="site-brand">
+                    <img src="images/radium-wordmark.png" alt="Radium">
+                </a>
+                <nav class="site-topnav" aria-label="Main">
+                        <a href="/" class="">Home</a>
+                        <a href="/Rooms" class="">Rooms</a>
+                        <a href="/Events" class="">Events</a>
+                        <a href="https://workshop-staging.radie.app" class="">Workshop</a>
+                        <a href="/Catalog" class="">Catalog</a>
+                </nav>
+                <form class="site-search" action="/Rooms" method="get" role="search" data-site-search="">
+                    <input type="search" name="q" placeholder="Search" aria-label="Search" autocomplete="off" data-site-search-input="">
+                    <button type="submit" class="site-search__submit" aria-label="Search">
+                        <img src="images/search.rled43pqi7.svg" alt="" width="18" height="18">
+                    </button>
+                    <div class="site-search__results" hidden="" data-site-search-results="">
+                        <a href="/Rooms" data-search-scope="/Rooms"><span data-search-term=""></span> <span class="site-search__scope">in Rooms</span></a>
+                        <a href="/People" data-search-scope="/People"><span data-search-term=""></span> <span class="site-search__scope">in People</span></a>
+                        <a href="/Clubs" data-search-scope="/Clubs"><span data-search-term=""></span> <span class="site-search__scope">in Clubs</span></a>
+                        <a href="/Catalog" data-search-scope="/Catalog"><span data-search-term=""></span> <span class="site-search__scope">in Catalog</span></a>
+                    </div>
+                </form>
+            </div>
+            <div class="site-topbar__right">
+                    <a href="/SignUp" class="site-topbar__signup">Sign Up</a>
+                    <span class="site-topbar__or">or</span>
+                    <a href="/SignIn" class="site-topbar__login">Login</a>
+            </div>
+        </div>
+    </div>
+</header>
+    <div class="site-body">
+        <div class="site-announcement" role="status" style="background-color: #ff0000">Login and signup are not supported as an archive of a website.</div>
+
+        <main class="site-main">
+            <div class="signup">
+    <section class="signup__intro">
+        <img src="images/radium-signup-banner.dn42w1hpmg.png" alt="Radium Banner" class="signup__banner">
+        <h1 class="signup__title">Welcome to Radium!</h1>
+        <p>Join an ever-growing community of 27,000+ Rec Room refugees!</p>
+        <ul class="signup__perks">
+            <li>Play on PC, Quest, or IOS</li>
+            <li>Thousands of player-made rooms and games</li>
+            <li>Active and friendly community</li>
+        </ul>
+    </section>
+
+    <form method="post" action="/SignUp" class="signup__form account-form" aria-labelledby="signup-title" novalidate="" data-signup-form="">
+        <h2 id="signup-title" class="signup__title">Create an Account</h2>
+
+            <div class="form-group ">
+                <label for="InviteKey" class="control-label">Invite Key</label>
+                <input id="InviteKey" name="InviteKey" placeholder="RADIUM-ABCD-EFGH-IJKL-MNOP" aria-invalid="false" required="">
+                <p class="help-block">Don't have one? Ask a Radium player for one!</p>
+            </div>
+
+        <div class="form-group ">
+            <label for="Username" class="control-label">Username</label>
+            <input id="Username" name="Username" placeholder="Nutz4VR" autocomplete="username" minlength="3" maxlength="50" required="" data-username-check="/SignUp/ValidateUsername" aria-describedby="Username-message">
+            <p id="Username-message" class="help-block" data-username-message="" data-default="3-50 characters, letters and numbers only">3-50 characters, letters and numbers only</p>
+        </div>
+
+        <div class="form-group ">
+            <label for="Password" class="control-label">Password</label>
+            <input id="Password" name="Password" type="password" placeholder="**********" autocomplete="new-password" minlength="8" maxlength="64" required="">
+            <p class="help-block">8-64 characters</p>
+        </div>
+
+        <div class="form-group ">
+            <label for="ConfirmPassword" class="control-label">Confirm Password</label>
+            <input id="ConfirmPassword" name="ConfirmPassword" type="password" placeholder="**********" autocomplete="new-password" required="">
+            <p class="help-block">Must match your password</p>
+        </div>
+
+        <fieldset class="form-group ">
+            <legend class="control-label">Date of Birth</legend>
+            <div class="signup__date" data-date-picker="">
+                <select name="BirthMonth" aria-label="Month" title="Month" required="" data-date-month="">
+                    <option value="">Month</option>
+                        <option value="1">January</option>
+                        <option value="2">February</option>
+                        <option value="3">March</option>
+                        <option value="4">April</option>
+                        <option value="5">May</option>
+                        <option value="6">June</option>
+                        <option value="7">July</option>
+                        <option value="8">August</option>
+                        <option value="9">September</option>
+                        <option value="10">October</option>
+                        <option value="11">November</option>
+                        <option value="12">December</option>
+                </select>
+                <select name="BirthDay" aria-label="Day" title="Day" required="" data-date-day="">
+                    <option value="">Day</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                        <option value="11">11</option>
+                        <option value="12">12</option>
+                        <option value="13">13</option>
+                        <option value="14">14</option>
+                        <option value="15">15</option>
+                        <option value="16">16</option>
+                        <option value="17">17</option>
+                        <option value="18">18</option>
+                        <option value="19">19</option>
+                        <option value="20">20</option>
+                        <option value="21">21</option>
+                        <option value="22">22</option>
+                        <option value="23">23</option>
+                        <option value="24">24</option>
+                        <option value="25">25</option>
+                        <option value="26">26</option>
+                        <option value="27">27</option>
+                        <option value="28">28</option>
+                        <option value="29">29</option>
+                        <option value="30">30</option>
+                        <option value="31">31</option>
+                </select>
+                <select name="BirthYear" aria-label="Year" title="Year" required="" data-date-year="">
+                    <option value="">Year</option>
+                        <option value="2026">2026</option>
+                        <option value="2025">2025</option>
+                        <option value="2024">2024</option>
+                        <option value="2023">2023</option>
+                        <option value="2022">2022</option>
+                        <option value="2021">2021</option>
+                        <option value="2020">2020</option>
+                        <option value="2019">2019</option>
+                        <option value="2018">2018</option>
+                        <option value="2017">2017</option>
+                        <option value="2016">2016</option>
+                        <option value="2015">2015</option>
+                        <option value="2014">2014</option>
+                        <option value="2013">2013</option>
+                        <option value="2012">2012</option>
+                        <option value="2011">2011</option>
+                        <option value="2010">2010</option>
+                        <option value="2009">2009</option>
+                        <option value="2008">2008</option>
+                        <option value="2007">2007</option>
+                        <option value="2006">2006</option>
+                        <option value="2005">2005</option>
+                        <option value="2004">2004</option>
+                        <option value="2003">2003</option>
+                        <option value="2002">2002</option>
+                        <option value="2001">2001</option>
+                        <option value="2000">2000</option>
+                        <option value="1999">1999</option>
+                        <option value="1998">1998</option>
+                        <option value="1997">1997</option>
+                        <option value="1996">1996</option>
+                        <option value="1995">1995</option>
+                        <option value="1994">1994</option>
+                        <option value="1993">1993</option>
+                        <option value="1992">1992</option>
+                        <option value="1991">1991</option>
+                        <option value="1990">1990</option>
+                        <option value="1989">1989</option>
+                        <option value="1988">1988</option>
+                        <option value="1987">1987</option>
+                        <option value="1986">1986</option>
+                        <option value="1985">1985</option>
+                        <option value="1984">1984</option>
+                        <option value="1983">1983</option>
+                        <option value="1982">1982</option>
+                        <option value="1981">1981</option>
+                        <option value="1980">1980</option>
+                        <option value="1979">1979</option>
+                        <option value="1978">1978</option>
+                        <option value="1977">1977</option>
+                        <option value="1976">1976</option>
+                        <option value="1975">1975</option>
+                        <option value="1974">1974</option>
+                        <option value="1973">1973</option>
+                        <option value="1972">1972</option>
+                        <option value="1971">1971</option>
+                        <option value="1970">1970</option>
+                        <option value="1969">1969</option>
+                        <option value="1968">1968</option>
+                        <option value="1967">1967</option>
+                        <option value="1966">1966</option>
+                        <option value="1965">1965</option>
+                        <option value="1964">1964</option>
+                        <option value="1963">1963</option>
+                        <option value="1962">1962</option>
+                        <option value="1961">1961</option>
+                        <option value="1960">1960</option>
+                        <option value="1959">1959</option>
+                        <option value="1958">1958</option>
+                        <option value="1957">1957</option>
+                        <option value="1956">1956</option>
+                        <option value="1955">1955</option>
+                        <option value="1954">1954</option>
+                        <option value="1953">1953</option>
+                        <option value="1952">1952</option>
+                        <option value="1951">1951</option>
+                        <option value="1950">1950</option>
+                        <option value="1949">1949</option>
+                        <option value="1948">1948</option>
+                        <option value="1947">1947</option>
+                        <option value="1946">1946</option>
+                        <option value="1945">1945</option>
+                        <option value="1944">1944</option>
+                        <option value="1943">1943</option>
+                        <option value="1942">1942</option>
+                        <option value="1941">1941</option>
+                        <option value="1940">1940</option>
+                        <option value="1939">1939</option>
+                        <option value="1938">1938</option>
+                        <option value="1937">1937</option>
+                        <option value="1936">1936</option>
+                        <option value="1935">1935</option>
+                        <option value="1934">1934</option>
+                        <option value="1933">1933</option>
+                        <option value="1932">1932</option>
+                        <option value="1931">1931</option>
+                        <option value="1930">1930</option>
+                        <option value="1929">1929</option>
+                        <option value="1928">1928</option>
+                        <option value="1927">1927</option>
+                        <option value="1926">1926</option>
+                        <option value="1925">1925</option>
+                        <option value="1924">1924</option>
+                        <option value="1923">1923</option>
+                        <option value="1922">1922</option>
+                        <option value="1921">1921</option>
+                        <option value="1920">1920</option>
+                        <option value="1919">1919</option>
+                        <option value="1918">1918</option>
+                        <option value="1917">1917</option>
+                        <option value="1916">1916</option>
+                        <option value="1915">1915</option>
+                        <option value="1914">1914</option>
+                        <option value="1913">1913</option>
+                        <option value="1912">1912</option>
+                        <option value="1911">1911</option>
+                        <option value="1910">1910</option>
+                        <option value="1909">1909</option>
+                        <option value="1908">1908</option>
+                        <option value="1907">1907</option>
+                        <option value="1906">1906</option>
+                        <option value="1905">1905</option>
+                        <option value="1904">1904</option>
+                        <option value="1903">1903</option>
+                        <option value="1902">1902</option>
+                        <option value="1901">1901</option>
+                        <option value="1900">1900</option>
+                </select>
+            </div>
+            <p class="help-block">You must be at least 13 years old to register.</p>
+        </fieldset>
+
+        <div class="form-group ">
+            <div class="checkbox">
+                <label>
+                    <input type="checkbox" id="CodeOfConduct" name="CodeOfConduct" value="true" required="">
+                    I agree to the Radium Code of Conduct
+                </label>
+            </div>
+        </div>
+
+
+
+        <button type="submit" class="btn btn-primary" data-submit-once="">Create Account</button>
+    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8IWj5bD3qa1JushzfzxflS7eLbZhpyMRSdu7h9H5T5OOPeNvEf3zQRa9icblXlE71lU5l2JF_gFd5Od4DntWFY_tw8DwpfgtiP_VSCtR1US72HOkx9G2niZDm_FvyXNt-HQ53e3k2wt6ovLKoxpB3YU"></form>
+</div>
+        </main>
+        <footer class="site-footer">
+    <p class="site-footer__links">
+            <a href="https://ko-fi.com/recroomarchive">Donate</a>
+                <span class="site-footer__separator">|</span>
+            <a href="/Privacy">Privacy Policy</a>
+                <span class="site-footer__separator">|</span>
+            <a href="https://discord.gg/radium-rr">Discord</a>
+                <span class="site-footer__separator">|</span>
+            <a href="https://www.youtube.com/@Radium-RR">YouTube</a>
+                <span class="site-footer__separator">|</span>
+            <a href="https://www.tiktok.com/@radium_rr">TikTok</a>
+    </p>
+    <p>© 2026 Radium, a project by <a href="https://recroomarchive.org">Rec Room Archive</a>.</p>
+    <p>Radium is not affiliated with Rec Room Inc. All rights belong to their respective owners.</p>
+</footer>
+
+    </div>
+    <script src="js/site.y83qdlkjnq.js" defer=""></script>
+    <script src="js/rooms.p4ehxoliu9.js" defer=""></script>
+    
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a7096dda7a230b7c',t:'MTc5ODM4NjA4Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a7096dda7a230b7c',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; visibility: hidden;"></iframe>
+
+</body></html>

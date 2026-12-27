@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radium account</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon2.ico">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/radium-bootstrap.css">
+    <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="site-navbar">
+    <div class="site-topbar">
+        <div class="container site-topbar__inner">
+            <a class="site-brand" href="no-valid-server"><img src="images/radium-wordmark2.png" alt="Radium"></a>
+            <div class="dropdown site-menu">
+                <button type="button" class="site-topbar__link dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Menu <span class="caret"></span></button>
+                <ul class="dropdown-menu dropdown-menu-right">
+                    <li><a href="no-valid-url">Home</a></li>
+                    <li><a href="no-valid-url">Workshop</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</header>
+<main class="container">
+    <div class="row">
+        <div class="col-xs-12 col-sm-8 col-sm-offset-2 col-md-6 col-md-offset-3">
+            
+<div class="panel panel-primary auth-panel">
+    <div class="panel-heading"><h1 class="panel-title">Sign in to Radium</h1></div>
+    <div class="panel-body">
+        
+            <a class="btn btn-discord btn-lg btn-block" href="/ExternalLogin/Challenge?returnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Frequest_uri%3Durn%253Aietf%253Aparams%253Aoauth%253Arequest_uri%253ACC1D7EFA6A063C2982E9A2520DF60B41F643FA2A87011F0FE89C244038D1A0DD%26client_id%3Drecnet"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M19.3 5.3A17 17 0 0 0 15 4l-.5 1a15 15 0 0 0-5 0L9 4a17 17 0 0 0-4.3 1.3C2 9.4 1.3 13.4 1.6 17.3A17 17 0 0 0 6.9 20l1.1-1.8a11 11 0 0 1-1.7-.8l.4-.3a12 12 0 0 0 10.6 0l.4.3a11 11 0 0 1-1.7.8l1.1 1.8a17 17 0 0 0 5.3-2.7c.4-4.5-.7-8.5-3.1-12zM8.7 14.9c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1zm6.6 0c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1z"></path></svg>Sign in with Discord</a>
+            <div class="auth-or">or</div>
+        <form action="/Account/Login" method="post">
+            <input type="hidden" id="Input_ReturnUrl" name="Input.ReturnUrl" value="/connect/authorize/callback?request_uri=urn%3Aietf%3Aparams%3Aoauth%3Arequest_uri%3ACC1D7EFA6A063C2982E9A2520DF60B41F643FA2A87011F0FE89C244038D1A0DD&amp;client_id=recnet">
+            <div class="form-group">
+                <label class="control-label" for="Input_Username">Username or email</label>
+                <input class="form-control input-lg" placeholder="Username" autocomplete="username" autofocus="" type="text" data-val="true" data-val-required="The Username field is required." id="Input_Username" name="Input.Username" value="">
+            </div>
+            <div class="form-group">
+                <label class="control-label" for="Input_Password">Password</label>
+                <input type="password" class="form-control input-lg" placeholder="Password" autocomplete="current-password" data-val="true" data-val-required="The Password field is required." id="Input_Password" name="Input.Password">
+            </div>
+                <div class="checkbox"><label><input type="checkbox" data-val="true" data-val-required="The RememberLogin field is required." id="Input_RememberLogin" name="Input.RememberLogin" value="true"> Remember me on this device</label></div>
+            <button class="btn btn-primary btn-lg btn-block" name="Input.Button" value="login">Sign in</button>
+            <p class="text-center auth-after"><a href="no-valid-url">Forgot your password?</a></p>
+        <input name="__RequestVerificationToken" type="hidden" value="CfDJ8LnLr-cy-xpDi02J0nW-TASZb_3hqcbCaA2noho9pDXIeDhpNB0A8TdyZw2YJnjudL2BNEI4zI__iIovXSDY3-s-ZIJAvmek_VP9Aap4OxAhlX4YPR4EWyU_SVK7SibCRzyMyd022VezUPgIOEDgRYU"><input name="Input.RememberLogin" type="hidden" value="false"></form>
+    </div>
+</div>
+
+        </div>
+    </div>
+</main>
+<footer class="site-footer">
+    <div class="container text-center">RecRoomArchive is not affiliated with Rec Room Inc. (RIP)</div>
+</footer>
+<script src="js/jquery.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a7054d639874664a',t:'MTc5ODM0MjgxMA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a7054d639874664a',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+
+</body></html>
